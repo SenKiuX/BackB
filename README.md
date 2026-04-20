@@ -1,0 +1,14 @@
+# Estructura
+- una API separa responsabilidades
+-src
+  -server.js
+  - app.js
+  -Routes/
+    -product.routes.js
+  -controllers/
+    -product.controller.js
+  -middlewares/
+    -auth.middleware.js
+  - data/
+  -products.js
+  -package.jsan
